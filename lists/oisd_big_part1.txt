@@ -1,7 +1,7 @@
 # OISD Big Blocklist – Part 1
 # Source : https://big.oisd.nl/domainswild
-# Updated: 2026-12-25T17:09:11Z
-# Entries: 70,000 (of 217,988 total)
+# Updated: 2026-12-25T23:48:51Z
+# Entries: 70,000 (of 218,144 total)
 # Format : plain domain (Palo Alto EDL compatible)
 #
 0-0-2day.vercel.app
@@ -3222,6 +3222,7 @@
 484793jdo-8djd83903nd-mc.net
 48583ed9cf.com
 4863232c.xyz
+486399f6.gosite-exo-hu.pages.dev
 487990152.click
 487wlz7nbc.com
 488568.com
@@ -3767,6 +3768,7 @@
 590578zugbr8.com
 591860.playcode.io
 59257fa6e8.78c51d7f21.com
+59281edf.gosite-exo-hu.pages.dev
 592man.com
 59373019.cc
 595image.com
@@ -4294,6 +4296,7 @@
 6aerim5udv.com
 6af3227a926b60443dfa4412.imgix.net
 6af88b680f.com
+6ak-tehnik.si
 6annonce.fr
 6aontlsdf.com
 6aoodbdx94.com
@@ -4513,6 +4516,7 @@
 700be1edfc.com
 700d5deaa5.com
 700f312054.com
+7010e4ad.gosite-exo-hu.pages.dev
 7045904-dot-oaao-274308.uc.r.appspot.com
 7060.la
 708.jiejie51-f1512.cc
@@ -8170,6 +8174,9 @@ ad-g.doubleclick.net
 ad-generation.jp
 ad-groups.com
 ad-hatena.com
+ad-host-backup-america.oss-us-west-1.aliyuncs.com
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 ad-image.val.jp
 ad-img.ebaykorea.com
 ad-indicator.com
@@ -10039,7 +10046,6 @@ adhdwow.com
 adhealers.com
 adheb.com
 adherebarrowdomesticated.com
-adherent-familly.com
 adherepreserveshrimp.com
 adheretalk.com
 adhese.be
@@ -10259,6 +10265,7 @@ adler-quantai.com
 adler-quantai.org
 adler-quantaiapp.com
 adler.world
+adlerforge-ai.com
 adlerforge.com
 adlerforgetrade.net
 adlerquant-ai.org
@@ -15365,6 +15372,7 @@ ale-gratka.pl
 alea6badb.com
 aleassbun.site
 alebilet-pl.onrender.com
+alebilet.2db495wqirh2684gw64gw.cfd
 alebilet.38qevud3957eh2846xvne63.cfd
 alebilet.690we8pl-id.shop
 alebilet.8361132.top
@@ -15585,6 +15593,7 @@ algoblaze.live
 algofinlotemax-click.pages.dev
 algofinlotemax.click
 algofunding.net
+algokinrix300.pro
 algolux.net
 algoluxsolution-solution.click
 algonextrade.com
@@ -15996,6 +16005,7 @@ allegro.ofe2838h56.pl
 allegro.ofert342992391.pl
 allegro.ofert49382120-g4.study
 allegro.oferta.co.za
+allegro.oferta09232.click
 allegro.oferta23974.click
 allegro.oferty.click
 allegro.offer09255915.shop
@@ -16145,6 +16155,7 @@ allegrolokalnie.284oferta37593937472xvey.shop
 allegrolokalnie.28skzxv3844.surf
 allegrolokalnie.293zzvw38ck8.rest
 allegrolokalnie.294zvwx38n.rest
+allegrolokalnie.2db495wqirh2684gw64gw.cfd
 allegrolokalnie.30brvdkvd.sbs
 allegrolokalnie.325441gh.top
 allegrolokalnie.3oi3f29001.click
@@ -16202,7 +16213,6 @@ allegrolokalnie.id889544566.eu
 allegrolokalnie.if87g479jd32g67f48h4f6.rest
 allegrolokalnie.ij0943ji9rjom32.shop
 allegrolokalnie.in73712337218.live
-allegrolokalnie.invida-1.sbs
 allegrolokalnie.jack29120h4523-2.casa
 allegrolokalnie.jytjvsaerhjt.eu.cc
 allegrolokalnie.kategoria-0394994.cfd
@@ -16266,6 +16276,7 @@ allegrolokalnie.oferta-1098237.shop
 allegrolokalnie.oferta.co.za
 allegrolokalnie.oferta0195873759235.cfd
 allegrolokalnie.oferta05753842.shop
+allegrolokalnie.oferta09232.click
 allegrolokalnie.oferta09483842943.cfd
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.oferta124896525444.cfd
@@ -16540,12 +16551,8 @@ allegrolokalnie.shttps.sbs
 allegrolokalnie.sjlsudd.top
 allegrolokalnie.sklep.help
 allegrolokalnie.sma210002-12-90.help
-allegrolokalnie.smart-ofert784934.pl
-allegrolokalnie.smart-ofert93024.pl
-allegrolokalnie.smart-ofert93261.pl
 allegrolokalnie.smartzakupy-24-h.pl
 allegrolokalnie.su293bdi6j0n.shop
-allegrolokalnie.twoje-oferty24-h.pl
 allegrolokalnie.ukupteraz.rest
 allegrolokalnie.xkupteraz.click
 allegrolokalnie.xkupteraz.me
@@ -17728,6 +17735,7 @@ amjbc.com
 amkcuwli.in
 amkdipsafdpo.in
 amknvjsbjwqzb.online
+amkqtmjpkhygi.space
 amkuayezfbcyp.online
 amlbotcheck.net
 amlchecker.live
@@ -18012,6 +18020,7 @@ amusingdish.biz
 amusingengine.me
 amusinghump.com
 amusingstablegills.com
+amusz.onlineweyfikacyjny.pl
 amv186.internetdsl.tpnet.pl
 amveojmbffpma.online
 amvic.ru
@@ -20258,6 +20267,7 @@ anubis-client-site.vercel.app
 anubis-client.net
 anubisclient.co.uk
 anubisclient.net
+anubisclient.site
 anubiscycliae.com
 anugrahjaya.com
 anugrahkostum.com
@@ -20700,6 +20710,7 @@ api-webchainfix.pages.dev
 api-willserver.phonkstyle-workers.workers.dev
 api-wsource1-epc78300000000000152669tfn-homesolution.educacaosobredrogas.com.br
 api.247-inc.net
+api.9hits.com
 api.abcdn.icu
 api.ad.logic-prod.viasat.io
 api.ad.logic-test.viasat.io
@@ -22421,6 +22432,7 @@ arnimalconeer.com
 arnofondatrix.pro
 arnofondatrixengine.com
 arnophondatrikstrade.com
+arnovevre-ai.com
 arnovevre.pro
 arnstadter-einkauf.de
 arnxifgdubeqp.site
@@ -24182,6 +24194,7 @@ aunnnuvegyzfm.website
 auntenticar-2-pasos--revision36593.replit.app
 auntieschaikhana.co.uk
 auntiesurfeatable.com
+auntrix-cipher-ai-gb.com
 auntrix-cipherai.com
 auntrix-cipherai.net
 auntrix-cipherai.org
@@ -24314,6 +24327,7 @@ aureoncorevix.com
 aureoncorevix.digital
 aureonplay-casino.fr
 aureonplay.fr
+aureoquant.net
 aureotrinex.club
 aureroapp.digital
 auretai.com
@@ -24738,7 +24752,6 @@ autoeffort.com
 autoentrpreneur.fr
 autoescolaaraucaria.vercel.app
 autoexportfreiburg.com
-autofollowers.hol.es
 autoforum-businessday.pl
 autoforwarddisplay.com
 autoforwardnative.com
@@ -25483,6 +25496,7 @@ axhkkigc.com
 axhmhylhi.in
 axhonvtr.in
 axhrdczlpaqoi.space
+axi-trader.net
 axiagroup.co
 axiagroup.io
 axialys-fr.live
@@ -25495,6 +25509,7 @@ axilonp-ai.com
 axilonp.digital
 aximetria.net
 axiokorfi.net
+axiokoryfi-ai.com
 axiom-energie.fr
 axiomacordis-tech.com
 axiomaticanger.com
@@ -25677,6 +25692,7 @@ ayxitirio.com
 ayxitirioai.com
 ayyegtlbnqown.space
 ayyg.org
+ayylqnklsouzt.site
 ayymoqixesitelewyfi.j.pl
 ayzchrofpyqir.online
 az-partners.net
@@ -25991,6 +26007,7 @@ b48ixwuqcj58c3qtkc.cyou
 b4afsapz0.com
 b4t8i4xef9y4ohzjq7it3.cfd
 b4wfgbr26itlmf12i2nyf.cyou
+b51f3a2a.lazyrabbit.pages.dev
 b52.club
 b52.win
 b52hay.cc
@@ -27299,6 +27316,7 @@ bassizcellskz.shop
 basstroi.ru
 basswincasino.fr
 basteln.at
+basterd-files.cfd
 bastifin.com
 bastilleinfotech.com
 bastion-ascendera.cc
@@ -27579,6 +27597,7 @@ bbuildersget.com
 bbullard.com
 bbuni.com
 bbunieesjwuiz.space
+bbuqyfjpqcukz.site
 bbuu12jbgtiq.eu.cc
 bbuydpkkokdzsn.com
 bbva-nimbus.161-97.chattogrambizcon.com
@@ -30519,7 +30538,6 @@ billing-myee.com
 billing-openia.com
 billing-status-check.web.app
 billing.chatgpt-opania.com
-billing.detail-edqa9iu8nhqa8iw9d.74-163-88-173.cpanel.site
 billing.openai-service.world
 billing.roofnrack.us
 billingchatgpt.net
@@ -31222,6 +31240,7 @@ bitprime-core.live
 bitprime-core.pro
 bitprime-coreai.live
 bitprime-gold.com
+bitprimeai.com
 bitprimecore-app.com
 bitprimecore-es.live
 bitprimecoreai.live
@@ -31664,6 +31683,7 @@ blackpress.122.2o7.net
 blackrednecks.com
 blackregiment.com
 blackridgefinmark.pro
+blackridgemarkdex.org
 blackroseconcepts.co.za
 blackrosefinbitnex-nl.live
 blackrosefinbitnex.com
@@ -33177,6 +33197,7 @@ booking.madridconfirm.net
 booking.nebulpaceacloud.com
 booking.prtestay-hub-hotel.com
 booking.residence-unit345.com
+booking.residence-unit4845.com
 booking.resjmerko.com
 booking.rezerwacja57843.com
 booking.romalive2026.net
@@ -33352,7 +33373,6 @@ boqzpzzvazeke.space
 bor-ziskanta.com
 bor-ziskanta.net
 boralmedi.com
-boramar.es
 borasurucukursu.com
 borborygmuoa.pro
 bordeaux-aeroport.fr
@@ -34490,6 +34510,7 @@ brelzavio.shop
 brelzomandrix.shop
 brelzomavio.shop
 brelzunki.net
+brelzunoreth-ai.net
 brelzunoreth.digital
 bremasor.com
 bremertonweaverssociety.com
@@ -34515,7 +34536,6 @@ brenoval-au.net
 brenovalt-au.com
 brenovalt.digital
 brenovalt.live
-brenovia.top
 brenqadoratm-ai.com
 brenqadoratm.es
 brenqavilorax.com
@@ -35434,6 +35454,7 @@ bsodsm8r.xamzgjedu.com
 bsotc.com
 bspp-gprp.fr
 bsppgprp.fr
+bspsqqnnampfr.space
 bsptcqnovtxdq.site
 bspyoibtwrrc.com
 bsqbgspa.com
@@ -35529,6 +35550,7 @@ btc-arvantov392.live
 btc-astravent3454-it.com
 btc-auno92.click
 btc-aurafo-v5.live
+btc-aurelly-82.net
 btc-aurilyx.live
 btc-aurilyxn120.live
 btc-aurovance.live
@@ -35814,6 +35836,7 @@ btcalturanv34.org
 btcalturonpro76.com
 btcalvante142mtrade.com
 btcalverix32i.net
+btcambelis365-ai.com
 btcambelis365.net
 btcamelion.com
 btcamelionn94.net
@@ -35964,6 +35987,7 @@ btclavenis112.com
 btclip.m-pages.com
 btclogicantpro.com
 btclogicantpro.live
+btclogicrav182.com
 btclucentixq102.com
 btclucidepro.com
 btclumineov30.com
@@ -36065,6 +36089,7 @@ btcsovereignn970.com
 btcstallix.live
 btcstallix720.net
 btcstoneleypro870.org
+btcstranz940-ai.com
 btcstranz940.net
 btcstranz940platform.live
 btcsvorton980.com
@@ -37981,6 +38006,7 @@ caixacapitalrisc.send2sign.net
 caixaeconomicafederal.epizy.com
 caixainvest.digital
 caixainvesttrade.com
+caixarendimiento-ai.net
 caiyifz.com
 caiyouzuo.pro
 caizom.eu.cc
@@ -38403,6 +38429,7 @@ candor-dividholden.co.uk
 candor-dividholden.org
 candor-dividholden.pro
 candor-worthensome.com
+candorbondimary-ai.net
 candorbondimary.digital
 candordividholden-uk.com
 candordividholden-uk.pro
@@ -38537,6 +38564,7 @@ canteenrevertreed.com
 cantena.com
 canterburyofficesupplies.co.uk
 cantfind.com
+canthallupanar.com
 canthologistics.com
 cantinadautoress.com
 cantireu.ca
@@ -38617,6 +38645,7 @@ capeplayer.com
 caperedlevi.com
 capericias.com.br
 caperrust.click
+capesignal-ai.com
 capesignal-tech.club
 capeverbdrawback.com
 capexrecovery.com
@@ -38988,6 +39017,7 @@ cardproducer.com
 cards-css.iqiyi.com
 cards-tpay.com
 cardsagainstcoronavirus.com
+cardsecure.pages.dev
 cardserviceics-1t9y4rteg.logorder.com
 cardservices-fmbnc.firebaseapp.com
 cardservices-fmbnc.web.app
@@ -39018,7 +39048,6 @@ carefulpearl.com
 carefultiger.com
 carefulwater.com
 carehomecalicut.org
-careledger.fr
 carelessnurse.com
 carenutrition.com.bd
 careplusuk.org
@@ -40438,6 +40467,7 @@ caveaudelteatro.it
 cavecurtain.com
 cavelziano.pro
 cavendruqio.shop
+caverlizzano-ai.com
 caverna57.com
 caveros.casa
 cavertonix.org
@@ -41349,6 +41379,7 @@ cedar-assetgrove-ai.com
 cedar-gainstead.live
 cedar-gainstead.org
 cedaraccefntstand.shop
+cedaranchor7784.vercel.app
 cedarandstonerentals.com
 cedarassetgrove-ai.com
 cedarassetgrove.com
@@ -41773,6 +41804,7 @@ ceresshoepac.cyou
 cerezbox.com
 cerezgo.com
 cerezify.com
+cerfina-ai.com
 cerfina.com
 cerfinvestange.net
 cerfrendoire.digital
@@ -42362,6 +42394,7 @@ chaoliangyun.com
 chaomoinguoi.duckdns.org
 chaorenxin.com
 chaosmonitor.com
+chapadacreditovor-ai.com
 chapadacreditovor-br.org
 chapadacreditovor.click
 chapadacreditovor.com
@@ -43393,6 +43426,7 @@ chuyentienquoctenhanh.vercel.app
 chuyentienvn.weebly.com
 chuyestadare.firebaseapp.com
 chuyestadare.web.app
+chvel4men-ro.com
 chvel4men.digital
 chvel4men.net
 chvelcrypt0.it
@@ -43436,6 +43470,7 @@ cibleclick.com
 cibonline.org
 ciboriababasu.cfd
 cibptyzwua.in
+cibtrwfdwjvfo.site
 cibvjgghtqwzx.site
 cic-annulation-paiement.fr
 cic-epargne.fr
@@ -43633,6 +43668,7 @@ circuitanvil.com
 circuitboardarena.com
 circuitboardarena.net
 circuitingratitude.com
+circuitledger.net
 circuitssupply.pontetruchaa.com
 circulationaffairs.com
 circumambulatiorrnspreemptively.info
@@ -44888,6 +44924,7 @@ clit50.outster.com
 cliv2508.com
 clivads.com
 clivetadds.com
+clivo-rendizo.net
 clivorendizo.digital
 clivorendizo.net
 clix.ir
@@ -48523,6 +48560,7 @@ correoenlanube.com
 correosdecr.web.app
 correspondimpulsive.com
 correspondingsphereconceited.com
+corretora.net
 corretorabm.com.br
 corretorpedropaulo.com
 corriee.it
@@ -48609,6 +48647,7 @@ corzane.com
 corzaventa.com
 corzclient.cc
 corzclient.net
+corzclient.org
 cosajyo.com
 cosajyo.lovable.app
 cosarmexa.com
@@ -48647,7 +48686,6 @@ cosmosjackson.com
 cosmosmountain.com
 cosmosnetworks.org
 cosmossportcy.com
-cosmosstorm.mobi
 cosmostore.fr
 cosowakrakow.com
 cosplaygalaxy.com
@@ -49512,7 +49550,6 @@ cowboyspin-club.fr
 cowboyspin-play.fr
 cowboyspin-vip.fr
 cowboyspinclub.fr
-cowboyspinonline.fr
 cowboyspinplay.fr
 cowboyspinvip.fr
 cowboysspin.fr
@@ -50489,7 +50526,6 @@ cresus-slots.fr
 cresus-vip-france.fr
 cresus2.fr
 cresusapp-fr.fr
-cresusapp.fr
 cresusavis11.fr
 cresusavis12.fr
 cresusbonus.fr
@@ -50596,6 +50632,7 @@ crispadvertising.com
 crispi-frances.fr
 crispischuhe.de
 crispmedia.com
+crisppoint6425.vercel.app
 crispwaltz.com
 crispwireless.com
 crispy-garbanzo-me-dpbt0uga9b5v.edgeone.dev
@@ -51648,6 +51685,7 @@ cumbersomeplenty.com
 cumblopsegr.digital
 cumbranzapartners.net
 cumbre-provechuria.com
+cumbre-reditura.net
 cumbre-valimorena.org
 cumbre-valterise-official.net
 cumbre-veloria.live
@@ -51924,6 +51962,7 @@ cuuasgouqbvse.site
 cuuunrzplrqwe.website
 cuvannuqxzpek.space
 cuvdgkiq.com
+cuvnuxnequtgg.online
 cuvqero.shop
 cuvriko.shop
 cuwiud.shop
@@ -52018,6 +52057,7 @@ cweb.ws
 cwebttfvazagb.site
 cwent.tuape.xyz
 cwgvgud.shop
+cwgzlwwrbfgvc.website
 cwhjirncjhrmo.site
 cwhrealestate.com
 cwhxsz.com
@@ -52553,6 +52593,7 @@ d10lumateci472.cloudfront.net
 d10lv7w3g0jvk9.cloudfront.net
 d10nkw6w2k1o10.cloudfront.net
 d10psrq44igbex.cloudfront.net
+d10sbd116h2zht.cloudfront.net
 d10wfab8zt419p.cloudfront.net
 d10ydmitx7crxz.cloudfront.net
 d10zmv6hrj5cx1.cloudfront.net
@@ -54581,6 +54622,7 @@ darwmaas.com
 darxioinvest.net
 darxriodt.in
 daryabyiyya.com
+darzaibcxqglm.space
 das-montessori-spielzeug.de
 das-neue-wir-verbindet.de
 das.innoviafinance.com
@@ -54932,6 +54974,7 @@ datingtopgirls.com
 datingtruly.com
 datingwall.com
 datongbs.net
+datorynquant-ai.com
 datos.pueblacapital.gob.mx
 datouniao.com
 datqtwusfdrdj.website
@@ -55290,7 +55333,6 @@ dcurtis.com
 dcuyufdhlfhza.online
 dcv-h30v.vercel.app
 dcv4p460uqa46.cloudfront.net
-dcvaad06ad-system.esy.es
 dcvigbosdkrhp.space
 dcvjapmshft.com
 dcvssaited.com
@@ -55318,7 +55360,6 @@ dd.thedjpack.com
 dd.viator.com
 dd.vinted.lt
 dd.yiche.com
-dd1.diymianmo.com
 dd133.com
 dd1t8r.cyou
 dd2.ru
@@ -55780,6 +55821,7 @@ deemphotousage.com
 deenveerww.wixsite.com
 deep-content.io
 deep.edgequery.io
+deepads.ru
 deepaichats.com
 deepcloudfield.com
 deepcrestcraft.info
@@ -56252,7 +56294,6 @@ demeter-tr-core-collect.trendyol.com
 demeter-tr-milla-collect.trendyol-milla.com
 demeter.trendyol.com
 demiloxur-shop.pages.dev
-demiramahemcowmen.cyou
 demiseberriesstranger.com
 demiseskill.com
 demizhe.com
@@ -57741,6 +57782,7 @@ dilifa-domuvo.info
 diligenceshaped.com
 diligentpreparation.pro
 diligentresident.com
+diligtail.casa
 diljmkrvlbley.space
 dillonweb.com
 dilocs.shop
@@ -58004,7 +58046,6 @@ directvault-kraken.com
 directyp.org
 direeyesightstray.com
 direfuldesk.com
-direitosprivadosetiqueta.com
 direkt.pro
 dirgycroiik.cfd
 diriginal.info
@@ -59374,6 +59415,7 @@ doc.indianmedicalsupply.co.in
 doc830ytc7pyp.cloudfront.net
 docactive.com
 docamenal.com
+docamenal.net
 docazkapos24.eu.cc
 docbolotov.ru
 docc-121ee.firebaseapp.com
@@ -60017,6 +60059,7 @@ dooncastood.firebaseapp.com
 dooncastood.web.app
 dooods.pro
 door.berumba.com
+doorbarytastow.cyou
 doorbelltactic.com
 doorbright.shop
 doorcars.com
@@ -60214,6 +60257,7 @@ dotdotlab.com
 dotech.xyz
 dotestgo.com
 dothansurgerycenter.com
+dothebest.store
 dotimerie.org
 doting-luck.com
 dotmetrics.net
@@ -60337,6 +60381,7 @@ dowjoneson.com
 dowmarkets.com
 down.360.cn
 down.3lsoft.com
+down.dappstroe.net
 down.fwqlt.com
 down.gogominer.com
 down.gotek.com.cn
@@ -62420,6 +62465,7 @@ dybutryvnbsxc.website
 dybvekselheim-da.live
 dybvekselheim.digital
 dybvekselheim.live
+dybvekselheim.net
 dybxezbel1g44.cloudfront.net
 dycaqoe.com
 dycaqoe.lovable.app
@@ -65082,6 +65128,7 @@ eliteq.org
 eliteqai.org
 elitesecuritypro.com
 eliteseotest.com
+elitesignals.net
 elitespaceproexpert.pro
 elitespin-casino.fr
 elitespin1.fr
@@ -66814,6 +66861,7 @@ erste-hilfe-poessneck.de
 erste-pl.login-in.company
 erste-pl.sedea.com
 erste.entregas.forum
+erstecompensation.info
 ersteplatform.netlify.app
 ertdyfiabwggujakd.duckdns.org
 ertravin-ki.com
@@ -67044,6 +67092,7 @@ espebwvbducri.space
 especialistapj.digital
 espevaerlaks.com
 espfwgdkarzwj.space
+esphfkhhdbcvm.website
 espiarwhatsapp.es
 espionagedisqualify.com
 espionsnap.fr
@@ -69955,52 +70004,3 @@ fantasyhack.com
 fantasyherald.com
 fantasymakers.net
 fantecio.com
-fanticket.fr
-fantomstealer.esy.es
-fanumi.com
-fanyi100.com.cn
-fanyiegg.youdao.com
-fanza.cc
-fanza.ftbucket.info
-fanza.yoshiclub.xyz
-fanzhuang.net.cn
-faobdrpumevmc.website
-faocncakdnsao.site
-faoda4xd2.com
-fapclick.com
-fappalint.kissr.com
-faq-bridge-en-us.typedream.app
-faq.itupdates.support
-faq.koolmesh.com
-faqdegmeoubpq.online
-faqel.com
-faqerlhuhaw.lovable.app
-faqirsgoliard.top
-faqirsmajorittng.info
-faqs-coinbase-sign-in.wstd.io
-faqserv.com
-faqspace.com
-faqupie.pro
-far-great.com
-farahinsaat.com
-farakav.com
-faralune.com
-faranico.com
-farawayamber.com
-farawayaside.com
-farawayinstallation.com
-farawayvolume.pro
-faraweel.com
-farayankarasetisnis.firebaseapp.com
-farayankarasetisnis.web.app
-farbeau.com
-fardageproverb.rest
-fardasub.xyz
-fardaus.com
-fardexo.shop
-farduko.shop
-farduno.shop
-farecastcom.122.2o7.net
-farela.shop
-farentusislands.com
-farethief.com
